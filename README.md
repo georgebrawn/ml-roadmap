@@ -16,7 +16,7 @@ A structured, hands-on repository tracking my progress learning machine learning
 - [x] Run first Python test script and push to GitHub
 
 ### Phase 1: Explore the Map 
-- [ ] **1.1 Tabular classification:** Logistic Regression vs Random Forest vs XGBoost
+- [x] **1.1 Tabular classification:** Logistic Regression vs Random Forest vs XGBoost
 - [ ] **1.2 Image classification:** Small CNN tutorial
 - [ ] **1.3 Compression & reconstruction:** Autoencoder
 - [ ] **1.4 Sequences / time series:** Pre-transformer RNN or LSTM
@@ -38,4 +38,8 @@ A structured, hands-on repository tracking my progress learning machine learning
 - [ ] **4.3 Evaluation:** benchmark against a simple baseline and document what broke
 
 ## Progress Log
-- **1.1:** *(add 2–3 lines on speed, accuracy, and surprises after running)*
+- **1.1:** 
+Logistic Regression | Accuracy: 0.982 | Time (ms): 19.0
+Random Forest       | Accuracy: 0.956 | Time (ms): 390.9
+XGBoost             | Accuracy: 0.956 | Time (ms): 502.5
+- **2.2:**
